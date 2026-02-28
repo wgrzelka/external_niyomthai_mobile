@@ -1,0 +1,13 @@
+Uruchamianie aplikacji w pełni lokalnie (trzeba back lokalnie też uruchomić):
+C:\Users\grzel\Documents\SynologyDrive\external_niyomthai_mobile> flutter run  --dart-define=FLAVOR=dev --dart-define=API_BASE_URL=http://localhost:3003/api
+
+Uruchamianie aplikacji w pełni lokalnie z google_web_client_id do testów zakładania konta i logowania przez google
+flutter run -d chrome --dart-define=FLAVOR=dev --dart-define=API_BASE_URL=http://localhost:3003/api --dart-define=GOOGLE_WEB_CLIENT_ID=243094744917-cnt6srtn57ihav69eijj1mq17alj1odc.apps.googleusercontent.com
+lub ze stałym portem
+flutter run -d chrome --web-port=5000 --dart-define=FLAVOR=dev --dart-define=API_BASE_URL=http://localhost:3003/api --dart-define=GOOGLE_WEB_CLIENT_ID=243094744917-cnt6srtn57ihav69eijj1mq17alj1odc.apps.googleusercontent.com
+
+
+Uruchamianie aplikacji lokalnie z backendem na serwerze SynologyDrive
+flutter run  --dart-define=FLAVOR=dev --dart-define=API_BASE_URL=https://niyomthai.tplinkdns.com:5555/api
+
+flutter run -d chrome --web-port=5000 --dart-define=FLAVOR=dev --dart-define=API_BASE_URL=https://niyomthai.tplinkdns.com:5555/api --dart-define=GOOGLE_WEB_CLIENT_ID=243094744917-cnt6srtn57ihav69eijj1mq17alj1odc.apps.googleusercontent.com
